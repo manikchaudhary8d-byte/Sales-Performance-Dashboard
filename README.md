@@ -36,7 +36,7 @@ This project presents an interactive Sales Performance Dashboard built using Pow
 ## 📈 Key Insights
 - Technology category contributes the highest share of total sales (~36%), indicating strong and consistent customer demand.  
 - Phones emerge as the top revenue-generating product, acting as a key high-value driver.  
-- Mumbai and Bangalore are the top-performing regions, showing higher market penetration and customer engagement.  
+- Mumbai and Delhi are the top-performing regions, showing higher market penetration and customer engagement.  
 - Sales peak in Q2, indicating a seasonal trend that can guide inventory and marketing strategies.  
 
 ---
